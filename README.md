@@ -4,7 +4,7 @@
 
 ![Python](https://img.shields.io/badge/Python-3.15-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Pygame-CE](https://img.shields.io/badge/Pygame--CE-2.5.8-00D4FF?style=flat-square)
-[![Instagram](https://img.shields.io/badge/Instagram-%40shubham__bramhane16-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/shubham_bramhane16/)
+[![Instagram](https://img.shields.io/badge/Instagram-%40shubham.devlog-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/shubham.devlog/)
 
 ---
 
@@ -60,4 +60,4 @@ python kintsugi_butterfly.py --snapshot ./check_frames
 
 ## Connect
 
-Built by **Shubham Bramhane** — follow **[@shubham_bramhane16](https://www.instagram.com/shubham_bramhane16/)** on Instagram for more Python creative coding & 3D particle reels.
+Built by **Shubham Bramhane** — follow **[@shubham.devlog](https://www.instagram.com/shubham.devlog/)** on Instagram for more Python creative coding & 3D particle reels.
